@@ -185,3 +185,13 @@ section.intro{padding:0;height:190svh;background:var(--m);color:#fff}
 @media(max-width:860px) and (max-height:700px){.icard{width:min(190px,50vw)}.ichips{display:none}}
 @media(prefers-reduced-motion:reduce){section.intro{height:auto}.intro .pin{position:relative;min-height:100svh}}
 @media(max-width:860px){.igrid{padding-top:92px;gap:14px}.icard{width:min(210px,52vw)}.iname{font-size:clamp(2.6rem,12vw,3.6rem)}.ichips{display:none}.itag{font-size:1rem;margin-top:10px}.intro .pill{font-size:.8rem}.ibadge{bottom:auto;top:62%;right:2%;max-width:9.5em;font-size:.75rem;padding:8px 12px;border-radius:14px}.cta2.il{margin-top:18px}.cta2.il .btn{padding:12px 20px;font-size:.92rem}}
+
+/* cut-out portrait with depth layers */
+.istage{align-self:end;height:100svh;display:flex;align-items:flex-end;justify-content:center}
+.iarch{position:absolute;bottom:0;left:50%;margin-left:-41%;width:82%;height:78%;border-radius:999px 999px 0 0;background:linear-gradient(180deg,var(--r),rgba(158,74,139,.15) 85%,transparent);will-change:transform}
+.iring{position:absolute;bottom:52%;left:50%;margin-left:-46%;width:92%;aspect-ratio:1;border-radius:50%;border:1.5px dashed rgba(255,243,230,.28);will-change:transform;pointer-events:none}
+.intro .icard{width:auto;height:88%;aspect-ratio:auto;border-radius:0;overflow:visible;box-shadow:none;background:none;transform-origin:50% 100%}
+.intro .icard img{width:auto;height:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45));-webkit-mask-image:linear-gradient(to bottom,#000 82%,transparent 99%);mask-image:linear-gradient(to bottom,#000 82%,transparent 99%)}
+.ibadge{bottom:22%;left:-2%}
+@media(max-width:860px){.istage{height:auto;align-self:auto}.intro .icard{height:44svh}.iarch{height:85%}.iring{bottom:40%}.ibadge{top:auto;bottom:18%;right:0}.igrid{padding-top:76px}}
+@media(max-width:860px) and (max-height:700px){.intro .icard{height:36svh}}

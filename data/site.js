@@ -21,7 +21,9 @@ window.SITE = {
   // ---- Images (replace the file with the same name, or change the path) ----
   // casual = the photo on the About page
   images: {
-    casual: "images/profile/casual.webp"
+    casual: "images/profile/casual.webp",
+    // the first screen: your photo with the background removed (transparent .webp or .png)
+    cutout: "images/profile/cutout.webp"
   },
 
   // ---- Navigation (label + file name) ----
