@@ -53,11 +53,11 @@ window.CASES = [
     industry: "UAE real estate",
     title: "Lead generation for Dubai off-plan launches",
     summary: "Email, WhatsApp, SMS, social media and paid campaigns for a Dubai property developer's off-plan launches.",
-    outcome: "4,598 leads in six months. Email leads cost AED 47 each, about a third of the cost of paid-ad leads, and WhatsApp brought in 268 more.",
-    period: "Jun 2026 – Present",
+    outcome: "5,381 leads in five months across paid ads, email and WhatsApp. Email brought 216 qualified leads at AED 237 each, about 6.6x cheaper than a qualified lead from paid ads (AED 1,562). WhatsApp added 268 leads, 70 of them qualified.",
+    period: "Jun 2026 – Present (results 10 Jul – 14 Dec 2026)",
     role: "Digital Marketing Specialist, Springfield Properties LLC",
     platforms: ["Mailchimp", "MailerLite", "GetResponse", "Kit", "WhatsApp & SMS", "Social media", "Landing pages", "Meta Ads Manager", "Canva"],
-    challenge: "Off-plan launches need a steady flow of buyer enquiries. Relying on paid ads alone makes every lead expensive, so the other channels had to pull their weight.",
+    challenge: "Off-plan launches need a steady flow of buyer enquiries. Paid ads bring volume, but each qualified buyer from ads cost over AED 1,500, so the other channels had to bring in serious buyers for less.",
     approach: [
       "Built email, SMS and WhatsApp campaigns, social media content and landing pages for each launch.",
       "Set up 10 email marketing agents in under six months, with daily email auditing and reporting.",
@@ -65,10 +65,11 @@ window.CASES = [
       "Tracked every channel with UTM and KPI reports, and recommended where to move budget next."
     ],
     results: [
-      { value: "4,598", label: "Leads for off-plan launches" },
-      { value: "AED 47", label: "Per email lead in Nov 2026 (229 leads)" },
-      { value: "268", label: "WhatsApp leads, 70 of them qualified" },
-      { value: "10", label: "Email agents set up in under six months" }
+      { value: "5,381", label: "Leads across paid ads, email and WhatsApp" },
+      { value: "515", label: "Email leads, 216 of them qualified" },
+      { value: "AED 237", label: "Per qualified email lead, vs AED 1,562 from paid ads" },
+      { value: "AED 33", label: "Per email lead in Oct 2026 (275 leads)" },
+      { value: "900K+", label: "Emails sent across 7 lists in 1 – 14 Dec" }
     ],
     gallery: [],
     cover: ""

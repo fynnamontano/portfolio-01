@@ -66,11 +66,11 @@ window.SITE = {
     { value: "35", label: "Shopify stores run on email and SMS" },
     { value: "$3.6M", label: "Email & SMS revenue in 12 months" },
     { value: "24x", label: "Revenue for every $1 of email & SMS spend" },
-    { value: "4,598", label: "Leads for Dubai off-plan launches in 2026" },
-    { value: "AED 47", label: "Cost per email lead, Nov 2026" },
+    { value: "5,381", label: "Property leads for Dubai launches, Jul – Dec 2026" },
+    { value: "6.6x", label: "Cheaper qualified leads from email than paid ads" },
     { value: "10", label: "Years in digital marketing" }
   ],
-  resultsNote: "AN & Associates email and SMS stores, Dec 2024 – Nov 2025, and Springfield Properties, Jun – Dec 2026.",
+  resultsNote: "AN & Associates email and SMS stores, Dec 2024 – Nov 2025. Springfield Properties, 10 Jul – 14 Dec 2026.",
 
   // Numbers shown on the home page. "count" animates; "suffix" is added after it.
   stats: [

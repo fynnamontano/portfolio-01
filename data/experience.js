@@ -11,7 +11,8 @@ window.EXPERIENCE = [
       "Plan and manage digital marketing campaigns across multiple channels.",
       "Create and schedule content, promotional graphics and email campaigns.",
       "Manage email and SMS campaigns using Mailchimp, MailerLite, GetResponse and Kit.",
-      "Brought in 229 email leads in November 2026 at AED 47 per lead, and 268 WhatsApp leads, 70 of them qualified.",
+      "Email brought 515 leads and 216 qualified leads between July and December 2026, at AED 237 per qualified lead, about 6.6x cheaper than paid ads.",
+      "WhatsApp campaigns brought 268 leads, 70 of them qualified.",
       "Monitor campaign KPIs, prepare reports and recommend improvements.",
       "Manage Meta Ads, including audience targeting, retargeting, budget monitoring and optimization."
     ]
