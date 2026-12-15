@@ -1,6 +1,13 @@
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const S=window.SITE,AS=window.ASSETS||{},im=p=>AS[p]||p,esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const first=S.name.split(' ')[0];$('#nm').textContent=first;
+/* intro: name + photo first, photo turns in 3D as you scroll */
+if(S.intro){$('#iname').textContent=S.name+'.';$('#ieyebrow').textContent=S.hero.eyebrow;$('#itag').textContent=S.intro.tagline;$('#ichips').innerHTML=S.intro.chips.map(c=>`<span>${esc(c)}</span>`).join('');$('#ibadge').textContent=S.intro.badge;$('#iphoto').src=im(S.images.casual);$('#iwa').href=`https://wa.me/${S.whatsapp}?text=${encodeURIComponent(S.whatsappMessage)}`}
+{const sec=$('#intro'),card=$('#icard'),txt=$('.itxt'),badge=$('#ibadge'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;let raf=0;
+const tilt=()=>{raf=0;const r=sec.getBoundingClientRect(),range=Math.max(1,sec.offsetHeight-innerHeight),p=Math.min(1,Math.max(0,-r.top/range));
+const ry=-16+p*40,rx=4-p*10,sc=1-p*.12,ty=p*-30;card.style.transform=`perspective(1100px) rotateY(${ry}deg) rotateX(${rx}deg) scale(${sc}) translateY(${ty}px)`;
+card.style.setProperty('--sx',(50+ry*2.2)+'%');txt.style.transform=`translateY(${p*-60}px)`;txt.style.opacity=1-p*.9;badge.style.transform=`translate(${p*40}px,${p*-80}px)`};
+if(!still){addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(tilt)},{passive:true});addEventListener('resize',tilt);tilt()}}
 $('#eyebrow').textContent=S.hero.eyebrow;$('#h1').textContent=S.hero.headline;$('#lead').textContent=S.hero.lead;
 const wa=t=>`https://wa.me/${S.whatsapp}?text=${encodeURIComponent(t)}`;
 $('#wa').href=wa(S.whatsappMessage);$('#cv').href=S.cvFile;

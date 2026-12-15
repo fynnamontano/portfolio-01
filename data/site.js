@@ -36,6 +36,13 @@ window.SITE = {
     { label: "Contact", href: "contact.html" }
   ],
 
+  // ---- First screen: your name and photo ----
+  intro: {
+    tagline: "I help e-commerce and real estate brands grow with email, social media and campaigns that sell.",
+    chips: ["Email & SMS", "Social Media", "E-commerce", "Real Estate"],
+    badge: "$3.6M email & SMS revenue in 2025"
+  },
+
   // ---- Home page ----
   hero: {
     eyebrow: "Digital Marketing Specialist · Dubai, UAE",
