@@ -23,7 +23,9 @@ window.SITE = {
   images: {
     casual: "images/profile/casual.webp",
     // the first screen: your photo with the background removed (transparent .webp or .png)
-    cutout: "images/profile/cutout.webp"
+    cutout: "images/profile/cutout.webp",
+    // frames of the cut-out photo turning left to right, swapped as you scroll (leave [] to turn it off)
+    turn: Array.from({length: 13}, (_, i) => "images/profile/turn/t" + String(i).padStart(2, "0") + ".webp")
   },
 
   // ---- Navigation (label + file name) ----

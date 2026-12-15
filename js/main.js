@@ -3,9 +3,10 @@ const S=window.SITE,AS=window.ASSETS||{},im=p=>AS[p]||p,esc=t=>String(t).replace
 const first=S.name.split(' ')[0];$('#nm').textContent=first;
 /* intro: name + photo first, photo turns in 3D as you scroll */
 if(S.intro){$('#iname').textContent=S.name+'.';$('#ieyebrow').textContent=S.hero.eyebrow;$('#itag').textContent=S.intro.tagline;$('#ichips').innerHTML=S.intro.chips.map(c=>`<span>${esc(c)}</span>`).join('');$('#ibadge').textContent=S.intro.badge;$('#iphoto').src=im(S.images.cutout||S.images.casual);$('#iwa').href=`https://wa.me/${S.whatsapp}?text=${encodeURIComponent(S.whatsappMessage)}`}
-{const sec=$('#intro'),card=$('#icard'),arch=$('#iarch'),ring=$('#iring'),txt=$('.itxt'),badge=$('#ibadge'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;let raf=0,mx=0,my=0;
+{const sec=$('#intro'),card=$('#icard'),arch=$('#iarch'),ring=$('#iring'),txt=$('.itxt'),badge=$('#ibadge'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;let raf=0,mx=0,my=0,cf=-1;const TF=(S.images.turn||[]).map(im),pic=$('#iphoto');TF.forEach(u=>{const x=new Image();x.src=u});
 const tilt=()=>{raf=0;const r=sec.getBoundingClientRect(),range=Math.max(1,sec.offsetHeight-innerHeight),p=Math.min(1,Math.max(0,-r.top/range));
-const ry=-10+p*20+mx*8,rx=my*-5;card.style.transform=`perspective(1200px) translateY(${p*-10}px) rotateY(${ry}deg) rotateX(${rx}deg) scale(${1-p*.04})`;
+if(TF.length){const f=Math.round(Math.min(1,Math.max(0,.5+mx*.9+Math.sin(p*Math.PI*1.5)*.5))*(TF.length-1));if(f!==cf){cf=f;pic.src=TF[f]}}
+const ry=-4+p*8+mx*4,rx=my*-4;card.style.transform=`perspective(1200px) translateY(${p*-10}px) rotateY(${ry}deg) rotateX(${rx}deg) scale(${1-p*.04})`;
 arch.style.transform=`translate(${mx*-14}px,${p*40+my*-10}px) scale(${1-p*.08})`;ring.style.transform=`translate(${mx*-24}px,${p*110}px) rotate(${p*120}deg)`;
 txt.style.transform=`translateY(${p*-70}px)`;txt.style.opacity=1-p*.9;badge.style.transform=`translate(${p*50+mx*20}px,${p*-110+my*12}px)`};
 if(!still){addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(tilt)},{passive:true});addEventListener('resize',tilt);
