@@ -11,6 +11,8 @@ window.EXPERIENCE = [
       "Plan and manage digital marketing campaigns across multiple channels.",
       "Create and schedule content, promotional graphics and email campaigns.",
       "Manage email and SMS campaigns using Mailchimp, MailerLite, GetResponse and Kit.",
+      "Email brought 515 leads and 216 qualified leads between July and December 2026, at AED 237 per qualified lead, about 6.6x cheaper than paid ads.",
+      "WhatsApp campaigns brought 268 leads, 70 of them qualified.",
       "Monitor campaign KPIs, prepare reports and recommend improvements.",
       "Manage Meta Ads, including audience targeting, retargeting, budget monitoring and optimization."
     ]
@@ -33,7 +35,8 @@ window.EXPERIENCE = [
     place: "",
     period: "Oct 2022 – May 2026",
     bullets: [
-      "Managed email and SMS marketing campaigns for 30+ Shopify brands.",
+      "Managed email and SMS marketing campaigns for 35 Shopify stores.",
+      "My stores made $3.6M from email and SMS between Dec 2024 and Nov 2025, about 24x their spend and fees.",
       "Built automated flows, newsletters and promotional campaigns using Klaviyo and Yotpo.",
       "Conducted audience segmentation, A/B testing and campaign optimization.",
       "Analyzed campaign performance and delivered actionable insights."
