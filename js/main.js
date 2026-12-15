@@ -54,7 +54,7 @@ const c=s[step];$('#detail').innerHTML=`<div><h3>${esc(c[0])}</h3><p>${esc(c[1])
 if(scroll){const f=$('#flow'),n=$('#flow .on');f.scrollTo({left:n.offsetLeft-f.clientWidth/2+n.offsetWidth/2,behavior:'smooth'})}}
 $('#tabs').onclick=e=>{const b=e.target.closest('button');if(b){key=b.dataset.k;step=0;draw()}};$('#flow').onclick=e=>{const b=e.target.closest('button');if(b){step=+b.dataset.i;draw(1)}};
 $('#pv').onclick=()=>{step=Math.max(0,step-1);draw(1)};$('#nx').onclick=()=>{step=Math.min(GUIDES[key][1].length-1,step+1);draw(1)};draw();
-$$('#hpills .chip').forEach((c,i)=>{const t=['social','social','social','email','email','web'][i];c.onclick=()=>{if(t){key=t;step=0;draw()}$('#'+(['social','social','social','guides','guides','guides'][i])).scrollIntoView()}});
+$$('#hpills .chip').forEach((c,i)=>{const t=['email','social','ecom','','',''][i];c.onclick=()=>{if(t){key=t;step=0;draw()}$('#'+(['guides','guides','guides','cases','cases','cases'][i])).scrollIntoView()}});
 /* testimonials + contact */
 $('#tm').innerHTML=TESTIMONIALS.map(t=>`<div class="tq"><p>“${esc(t.quote)}”</p><div><span class="av">${esc(t.name[0])}</span><span><b>${esc(t.name)}</b><small>${esc(t.role)}</small></span></div></div>`).join('');
 $('#cintro').textContent=S.contactIntro;$('#ft').textContent=S.footerTagline;

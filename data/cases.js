@@ -13,44 +13,16 @@
    ===================================================================== */
 window.CASES = [
   {
-    id: "uae-real-estate",
-    tag: "Paid social & lead generation",
-    industry: "UAE real estate",
-    title: "Lead generation for Dubai off-plan launches",
-    summary: "Meta Ads, email, SMS and WhatsApp campaigns for a Dubai property developer's off-plan launches.",
-    outcome: "4,598 Meta leads at AED 133 each, and email leads at AED 47, about one-third of the Meta cost.",
-    period: "Jun 2026 – Present",
-    role: "Digital Marketing Specialist, Springfield Properties LLC",
-    platforms: ["Meta Ads Manager", "Mailchimp", "MailerLite", "GetResponse", "Kit", "WhatsApp & SMS", "Landing pages", "Canva"],
-    challenge: "Off-plan launches need a steady flow of buyer enquiries, and with a large Meta Ads budget every dirham of cost per lead matters. Relying on one paid channel also makes leads expensive.",
-    approach: [
-      "Ran Meta Ads lead generation campaigns: audience targeting, retargeting, budget monitoring and optimisation.",
-      "Built email, SMS and WhatsApp campaigns alongside the paid ads, plus social media and landing pages.",
-      "Set up 10 email marketing agents in under six months, with daily email auditing and reporting.",
-      "Tracked every channel with UTM and KPI reports, and recommended where to move budget next."
-    ],
-    results: [
-      { value: "AED 609K", label: "Meta Ads spend managed" },
-      { value: "4,598", label: "Meta Ads form leads" },
-      { value: "AED 133", label: "Average Meta cost per lead" },
-      { value: "229", label: "Email leads in Nov 2026, at AED 47 each" },
-      { value: "268", label: "WhatsApp leads, 70 of them qualified" },
-      { value: "10", label: "Email agents set up in under six months" }
-    ],
-    gallery: [],
-    cover: ""
-  },
-  {
     id: "shopify-email",
     tag: "Email & lifecycle marketing",
     industry: "Multi-brand e-commerce",
-    title: "Email and SMS marketing for 30+ Shopify brands",
-    summary: "Campaigns, newsletters and automated flows for a portfolio of Shopify stores.",
-    outcome: "In 12 months my 21 stores made $928K from email and SMS, about $14.80 for every $1 of spend and fees. December 2024 alone brought in $253K.",
+    title: "Email and SMS marketing for 35 Shopify stores",
+    summary: "Campaigns, newsletters and automated flows for online stores selling fashion, footwear, home décor, drinkware, pet accessories, car accessories, gifts and craft kits.",
+    outcome: "In 12 months my 35 stores made $3.6M from email and SMS, about $24 for every $1 of spend and fees. December 2024 alone brought in $1.09M.",
     period: "Oct 2022 – May 2026",
     role: "Email Marketing Specialist, AN & Associates",
     platforms: ["Klaviyo", "Yotpo SMS", "Shopify"],
-    challenge: "Each store needed consistent promotional campaigns and lifecycle flows, on its own seasonal calendar, across many different brands and audiences.",
+    challenge: "Each store needed steady promotions and lifecycle flows on its own seasonal calendar, across very different products and audiences, from apparel and slippers to lamps and car accessories.",
     approach: [
       "Built and maintained automated flows, newsletters and promotional campaigns in Klaviyo and Yotpo SMS.",
       "Segmented audiences so offers matched customer behaviour.",
@@ -58,11 +30,10 @@ window.CASES = [
       "Wrote the email copy, and reported KPIs and actionable insights to clients."
     ],
     results: [
-      { value: "$928K", label: "Email & SMS revenue, Dec 2024 – Nov 2025" },
-      { value: "14.8x", label: "Revenue vs. spend and fees" },
-      { value: "$253K", label: "Revenue in December 2024, holiday season" },
-      { value: "21", label: "Stores I ran in that year" },
-      { value: "30+", label: "Shopify brands managed since 2022" }
+      { value: "$3.6M", label: "Email & SMS revenue, Dec 2024 – Nov 2025" },
+      { value: "24x", label: "Revenue vs. spend and fees" },
+      { value: "$1.09M", label: "Revenue in December 2024, holiday season" },
+      { value: "35", label: "Shopify stores I ran" }
     ],
     gallery: ["analytics-flows-performance-summary-email-marketing.webp", "analytics-klaviyo-email-marketing-analytics.webp", "analytics-revenue-analytics-sms-marketing-yotpo.webp", "email-flash-sale.webp", "email-holiday-sale.webp", "email-big-sale.webp", "ecommerce-banners-grid.webp"],
     captions: [
@@ -75,6 +46,32 @@ window.CASES = [
       "E-commerce banners made for email headers and the store's homepage."
     ],
     cover: "email-flash-sale.webp"
+  },
+  {
+    id: "uae-real-estate",
+    tag: "Multi-channel lead generation",
+    industry: "UAE real estate",
+    title: "Lead generation for Dubai off-plan launches",
+    summary: "Email, WhatsApp, SMS, social media and paid campaigns for a Dubai property developer's off-plan launches.",
+    outcome: "4,598 leads in six months. Email leads cost AED 47 each, about a third of the cost of paid-ad leads, and WhatsApp brought in 268 more.",
+    period: "Jun 2026 – Present",
+    role: "Digital Marketing Specialist, Springfield Properties LLC",
+    platforms: ["Mailchimp", "MailerLite", "GetResponse", "Kit", "WhatsApp & SMS", "Social media", "Landing pages", "Meta Ads Manager", "Canva"],
+    challenge: "Off-plan launches need a steady flow of buyer enquiries. Relying on paid ads alone makes every lead expensive, so the other channels had to pull their weight.",
+    approach: [
+      "Built email, SMS and WhatsApp campaigns, social media content and landing pages for each launch.",
+      "Set up 10 email marketing agents in under six months, with daily email auditing and reporting.",
+      "Supported the paid campaigns with audience targeting, retargeting and budget monitoring.",
+      "Tracked every channel with UTM and KPI reports, and recommended where to move budget next."
+    ],
+    results: [
+      { value: "4,598", label: "Leads for off-plan launches" },
+      { value: "AED 47", label: "Per email lead in Nov 2026 (229 leads)" },
+      { value: "268", label: "WhatsApp leads, 70 of them qualified" },
+      { value: "10", label: "Email agents set up in under six months" }
+    ],
+    gallery: [],
+    cover: ""
   },
   {
     id: "email-testing",

@@ -5,7 +5,7 @@
 window.SITE = {
   name: "Fynna Montaño",
   fullName: "Fynna Keith E. Montaño",
-  title: "Digital Marketing & Media Campaign Specialist",
+  title: "Digital Marketing Specialist",
   location: "Dubai, United Arab Emirates",
 
   // ---- CONTACT (every button on the website uses these) ----
@@ -38,35 +38,35 @@ window.SITE = {
 
   // ---- Home page ----
   hero: {
-    eyebrow: "Digital Marketing & Media Campaign Specialist · Dubai, UAE",
-    headline: "Meta Ads, email and lead generation for real estate and e-commerce.",
-    lead: "Nearly 10 years planning, launching and optimising paid media, email, SMS and WhatsApp campaigns for UAE real estate, e-commerce and B2B technology brands. Right now I manage AED 609K in Meta Ads spend for Dubai off-plan launches.",
+    eyebrow: "Digital Marketing Specialist · Dubai, UAE",
+    headline: "Email, social media and campaigns that sell, for e-commerce and real estate.",
+    lead: "Nearly 10 years of email and SMS marketing, social media and digital campaigns for e-commerce stores, UAE real estate and B2B technology brands. I plan the campaign, build it, and report on what it brought in.",
     // the line under the headline that types itself out
     promptLead: "I help brands",
     typed: [
-      "generate property leads with Meta Ads.",
-      "turn email and WhatsApp into lower-cost lead channels.",
-      "run email and SMS flows for Shopify stores.",
-      "report on CPL, CTR and conversions, and act on them."
+      "turn email and SMS into a steady revenue channel.",
+      "run social media that people actually stop for.",
+      "bring in property leads across email, WhatsApp and ads.",
+      "report on what each campaign brought in, and act on it."
     ],
-    pills: ["Social Media", "Meta Ads", "Email & SMS", "Automation", "Lead Generation", "Analytics"]
+    pills: ["Email & SMS", "Social Media", "E-commerce", "Real Estate", "Lead Generation", "Analytics"]
   },
 
   // Results strip directly under the hero. Only numbers from the CV.
   results: [
-    { value: "AED 609K", label: "Meta Ads spend managed in 2026" },
-    { value: "4,598", label: "Meta Ads leads for Dubai off-plan launches" },
-    { value: "AED 133", label: "Average cost per Meta lead" },
+    { value: "35", label: "Shopify stores run on email and SMS" },
+    { value: "$3.6M", label: "Email & SMS revenue in 12 months" },
+    { value: "24x", label: "Revenue for every $1 of email & SMS spend" },
+    { value: "4,598", label: "Leads for Dubai off-plan launches in 2026" },
     { value: "AED 47", label: "Cost per email lead, Nov 2026" },
-    { value: "$928K", label: "Email & SMS revenue for 21 Shopify stores" },
-    { value: "14.8x", label: "Revenue for every $1 of email & SMS spend" }
+    { value: "10", label: "Years in digital marketing" }
   ],
-  resultsNote: "Springfield Properties, Jun – Dec 2026. AN & Associates Klaviyo and Yotpo stores, Dec 2024 – Nov 2025.",
+  resultsNote: "AN & Associates email and SMS stores, Dec 2024 – Nov 2025, and Springfield Properties, Jun – Dec 2026.",
 
   // Numbers shown on the home page. "count" animates; "suffix" is added after it.
   stats: [
     { count: 10, suffix: "", label: "Years in digital marketing" },
-    { count: 30, suffix: "+", label: "Shopify brands managed" },
+    { count: 35, suffix: "", label: "Shopify stores managed" },
     { count: 5, suffix: "", label: "Industries served" },
     { count: 3, suffix: "", label: "Languages spoken" }
   ],
@@ -74,7 +74,7 @@ window.SITE = {
   about: {
     heading: "A hands-on marketer with broad campaign experience.",
     paragraphs: [
-      "I am a Digital Marketing & Media Campaign Specialist in Dubai. I run Meta Ads lead generation, email, SMS and WhatsApp campaigns, and the reporting that tells us where to move budget next.",
+      "I am a Digital Marketing Specialist in Dubai. I run email, SMS and WhatsApp marketing, social media and digital campaigns, and the reporting that shows what is working and what to change next.",
       "My background spans e-commerce brands, technology and IT staffing businesses, real estate marketing and agency clients. I have worked across different markets and business types, handling both the creative and the operational sides of digital marketing.",
       "I enjoy connecting the details of audience, message, channel, creative and performance data, so marketing activity supports clear business goals."
     ],
@@ -120,5 +120,5 @@ window.SITE = {
   notice: "30 days",
 
   contactIntro: "Open to digital marketing opportunities in the UAE and international markets. Tell me about your brand, goals and timeline and I will get back to you.",
-  footerTagline: "Digital Marketing & Media Campaign Specialist · Meta Ads · Email · Lead generation"
+  footerTagline: "Digital Marketing Specialist · Email & SMS · Social media · E-commerce · Real estate"
 };
