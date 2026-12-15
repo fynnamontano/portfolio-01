@@ -46,7 +46,7 @@ window.CASES = [
     industry: "Multi-brand e-commerce",
     title: "Email and SMS marketing for 30+ Shopify brands",
     summary: "Campaigns, newsletters and automated flows for a portfolio of Shopify stores.",
-    outcome: "Email and SMS run for 30+ brands at once, with flows, A/B tests and KPI reports for each client.",
+    outcome: "In 12 months my 21 stores made $928K from email and SMS, about $14.80 for every $1 of spend and fees. December 2024 alone brought in $253K.",
     period: "Oct 2022 – May 2026",
     role: "Email Marketing Specialist, AN & Associates",
     platforms: ["Klaviyo", "Yotpo SMS", "Shopify"],
@@ -57,11 +57,17 @@ window.CASES = [
       "Ran A/B tests to improve engagement, conversions and email revenue.",
       "Wrote the email copy, and reported KPIs and actionable insights to clients."
     ],
-    results: [{ value: "30+", label: "Shopify brands managed" }],
+    results: [
+      { value: "$928K", label: "Email & SMS revenue, Dec 2024 – Nov 2025" },
+      { value: "14.8x", label: "Revenue vs. spend and fees" },
+      { value: "$253K", label: "Revenue in December 2024, holiday season" },
+      { value: "21", label: "Stores I ran in that year" },
+      { value: "30+", label: "Shopify brands managed since 2022" }
+    ],
     gallery: ["analytics-flows-performance-summary-email-marketing.webp", "analytics-klaviyo-email-marketing-analytics.webp", "analytics-revenue-analytics-sms-marketing-yotpo.webp", "email-flash-sale.webp", "email-holiday-sale.webp", "email-big-sale.webp", "ecommerce-banners-grid.webp"],
     captions: [
       "Klaviyo flow report: revenue, opens and clicks for the top automated flows.",
-      "Klaviyo performance summary with attributed revenue by channel.",
+      "Klaviyo campaign schedule for one of the stores.",
       "Yotpo SMS report: revenue, spend, ROI and orders from SMS campaigns.",
       "Flash sale campaign email for a Shopify brand.",
       "Holiday sale campaign email, part of a seasonal calendar.",

@@ -58,9 +58,10 @@ window.SITE = {
     { value: "4,598", label: "Meta Ads leads for Dubai off-plan launches" },
     { value: "AED 133", label: "Average cost per Meta lead" },
     { value: "AED 47", label: "Cost per email lead, Nov 2026" },
-    { value: "30+", label: "Shopify brands run on email and SMS" }
+    { value: "$928K", label: "Email & SMS revenue for 21 Shopify stores" },
+    { value: "14.8x", label: "Revenue for every $1 of email & SMS spend" }
   ],
-  resultsNote: "Springfield Properties, Jun – Dec 2026, and AN & Associates, 2022 – 2026.",
+  resultsNote: "Springfield Properties, Jun – Dec 2026. AN & Associates Klaviyo and Yotpo stores, Dec 2024 – Nov 2025.",
 
   // Numbers shown on the home page. "count" animates; "suffix" is added after it.
   stats: [
