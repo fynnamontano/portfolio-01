@@ -147,3 +147,18 @@ label{display:block;font-weight:600;font-size:.92rem;margin-bottom:14px}input,te
 .gal.wide{columns:2 340px;column-gap:18px}.gal.wide button{margin-bottom:18px;background:#fff;box-shadow:0 8px 26px rgba(56,25,50,.12)}.gal.wide button:hover img{transform:none}
 @media(max-width:560px){.gal.grid,.gal.tall{grid-template-columns:repeat(2,1fr);gap:10px}.gal.wide{columns:1}}
 .lb.scr .im{background:none;overflow-y:auto;width:min(94vw,640px);height:min(84vh,1400px);background:#fff;-webkit-overflow-scrolling:touch}.lb.scr .im img{display:block;width:100%;max-height:none;max-width:none;border-radius:0}
+
+/* results strip, tool groups, case study cards */
+section.kpis{padding:46px 0 40px;background:var(--m);color:#fff;text-align:center}
+.kstrip{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.kp{padding:10px 6px}.kp b{display:block;font:700 clamp(1.7rem,3.2vw,2.5rem) 'Bricolage Grotesque';color:var(--g);line-height:1.05;white-space:nowrap}.kp span{display:block;margin-top:8px;font-size:.92rem;opacity:.78;line-height:1.35}
+.knote{margin:18px 0 0;font-size:.82rem;opacity:.55}.klink{display:inline-block;margin-top:10px;color:var(--g);font-weight:600;text-decoration:none;border-bottom:1px solid currentColor}
+@media(max-width:900px){.kstrip{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){.kstrip{grid-template-columns:1fr 1fr}.kp:last-child{grid-column:span 2}}
+.tgh{margin-top:56px}.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}.tgrid h4{margin:0 0 14px;font-size:1.05rem}.tgrid .skills{margin:0;gap:8px}.tgrid .skills span{background:var(--g);font-size:.88rem;padding:7px 14px}
+@media(max-width:900px){.tgrid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.tgrid{grid-template-columns:1fr}}
+.cs .kv{height:100%;display:grid;grid-template-columns:repeat(3,1fr);align-items:center;gap:8px;padding:20px;color:#fff;text-align:left}.cs .kv b{display:block;font:700 clamp(1.2rem,2.2vw,1.8rem) 'Bricolage Grotesque';line-height:1.05;white-space:nowrap}.cs .kv span{display:block;font-size:.8rem;opacity:.85;margin-top:6px;line-height:1.3}
+.cs .oc{margin:12px 0 0;opacity:.9!important;font-size:.92rem}.cs .oc b{color:var(--r)}.cs .vl{display:inline-block;margin-top:14px;font-weight:600;color:var(--r);font-size:.92rem}.cs .bd{flex:1;display:flex;flex-direction:column}.cs .vl{margin-top:auto;padding-top:14px}
+.cs .kv{grid-template-columns:1fr;gap:10px;padding:18px 24px}.cs .kv div{display:flex;align-items:baseline;gap:10px}.cs .kv span{margin:0}
+.mg figure{margin:0}.mg figcaption{font-size:.82rem;opacity:.75;margin-top:6px;line-height:1.35}
+.mg figure button{width:100%;display:block}
+.tgrid .skills span,.tgrid .skills span:nth-child(n){background:var(--g);color:var(--k)}

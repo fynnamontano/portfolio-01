@@ -5,7 +5,7 @@
 window.SITE = {
   name: "Fynna Montaño",
   fullName: "Fynna Keith E. Montaño",
-  title: "Digital Marketing Specialist",
+  title: "Digital Marketing & Media Campaign Specialist",
   location: "Dubai, United Arab Emirates",
 
   // ---- CONTACT (every button on the website uses these) ----
@@ -38,15 +38,33 @@ window.SITE = {
 
   // ---- Home page ----
   hero: {
-    eyebrow: "Digital Marketing Specialist · Dubai, UAE",
-    headline: "Marketing that connects strategy, content and performance.",
-    lead: "I plan and run digital campaigns, manage social media and paid advertising, build email and SMS journeys, and use performance data to keep improving the results.",
+    eyebrow: "Digital Marketing & Media Campaign Specialist · Dubai, UAE",
+    headline: "Meta Ads, email and lead generation for real estate and e-commerce.",
+    lead: "Nearly 10 years planning, launching and optimising paid media, email, SMS and WhatsApp campaigns for UAE real estate, e-commerce and B2B technology brands. Right now I manage AED 609K in Meta Ads spend for Dubai off-plan launches.",
+    // the line under the headline that types itself out
+    promptLead: "I help brands",
+    typed: [
+      "generate property leads with Meta Ads.",
+      "turn email and WhatsApp into lower-cost lead channels.",
+      "run email and SMS flows for Shopify stores.",
+      "report on CPL, CTR and conversions, and act on them."
+    ],
     pills: ["Social Media", "Meta Ads", "Email & SMS", "Automation", "Lead Generation", "Analytics"]
   },
 
+  // Results strip directly under the hero. Only numbers from the CV.
+  results: [
+    { value: "AED 609K", label: "Meta Ads spend managed in 2026" },
+    { value: "4,598", label: "Meta Ads leads for Dubai off-plan launches" },
+    { value: "AED 133", label: "Average cost per Meta lead" },
+    { value: "AED 47", label: "Cost per email lead, Nov 2026" },
+    { value: "30+", label: "Shopify brands run on email and SMS" }
+  ],
+  resultsNote: "Springfield Properties, Jun – Dec 2026, and AN & Associates, 2022 – 2026.",
+
   // Numbers shown on the home page. "count" animates; "suffix" is added after it.
   stats: [
-    { count: 10, suffix: "+", label: "Years in digital marketing" },
+    { count: 10, suffix: "", label: "Years in digital marketing" },
     { count: 30, suffix: "+", label: "Shopify brands managed" },
     { count: 5, suffix: "", label: "Industries served" },
     { count: 3, suffix: "", label: "Languages spoken" }
@@ -55,7 +73,7 @@ window.SITE = {
   about: {
     heading: "A hands-on marketer with broad campaign experience.",
     paragraphs: [
-      "I am a Digital Marketing Specialist with experience in social media strategy, paid advertising, email and SMS marketing, marketing automation, content planning and campaign reporting.",
+      "I am a Digital Marketing & Media Campaign Specialist in Dubai. I run Meta Ads lead generation, email, SMS and WhatsApp campaigns, and the reporting that tells us where to move budget next.",
       "My background spans e-commerce brands, technology and IT staffing businesses, real estate marketing and agency clients. I have worked across different markets and business types, handling both the creative and the operational sides of digital marketing.",
       "I enjoy connecting the details of audience, message, channel, creative and performance data, so marketing activity supports clear business goals."
     ],
@@ -71,20 +89,35 @@ window.SITE = {
 
   // Tools (shown on Home and About)
   tools: [
-    "Meta Business Suite", "Meta Ads Manager", "Canva", "CapCut", "ChatGPT", "Claude", "Google Gemini",
-    "Klaviyo", "Mailchimp", "MailerLite", "GetResponse", "Zoho", "SendPulse", "Kit",
-    "Yotpo SMS", "WATI", "HubSpot", "Zoho CRM", "Zapier", "Shopify", "Amazon", "Cin7", "Faire",
-    "WordPress", "Netlify", "Unbounce", "Excel", "Google Sheets"
+    "Meta Ads Manager", "Meta Business Suite", "Klaviyo", "Mailchimp", "MailerLite", "GetResponse", "Omnisend",
+    "ActiveCampaign", "SendPulse", "Kit", "Zoho", "Yotpo SMS", "WATI", "HubSpot", "Zoho CRM", "Zapier",
+    "Shopify", "WooCommerce", "WordPress", "Unbounce", "Netlify", "Amazon Seller Central", "Cin7", "Faire",
+    "Canva", "CapCut", "Adobe Photoshop", "ChatGPT", "Claude", "Google Gemini", "Excel", "Google Sheets", "UTM Tracking"
+  ],
+
+  // Tools grouped by job (About section). Matches the CV.
+  toolGroups: [
+    ["Advertising", ["Meta Ads Manager", "Meta Business Suite"]],
+    ["Email, SMS & WhatsApp", ["Klaviyo", "Mailchimp", "MailerLite", "GetResponse", "Omnisend", "ActiveCampaign", "SendPulse", "Kit", "Zoho", "Yotpo SMS", "WATI"]],
+    ["CRM & automation", ["HubSpot", "Zoho CRM", "Zapier"]],
+    ["Web & e-commerce", ["WordPress", "Shopify", "WooCommerce", "Unbounce", "Netlify", "Amazon Seller Central"]],
+    ["Creative & AI", ["Canva", "CapCut", "Adobe Photoshop", "ChatGPT", "Claude", "Google Gemini"]],
+    ["Reporting", ["Excel", "Google Sheets", "UTM tracking", "KPI reports (CPL, CTR, conversion)"]]
   ],
 
   education: {
     degree: "BS Business Administration, Major in Financial Management",
     school: "Notre Dame of Dadiangas University",
     years: "2015 – 2019",
-    highlights: ["100% Scholar", "Business Plan Competition Champion", "Civil Service Commission Professional Passer", "NC III Bookkeeping Passer"],
-    languages: "English, Tagalog and Cebuano"
+    highlights: ["100% Academic Scholar", "Business Plan Competition Champion"],
+    certifications: ["TESDA NC III Bookkeeping", "Civil Service Commission Professional Eligibility"],
+    languages: "English (fluent), Tagalog and Cebuano"
   },
 
+  // Shown in the contact card. UAE recruiters screen on these first.
+  visa: "UAE Employment Visa",
+  notice: "30 days",
+
   contactIntro: "Open to digital marketing opportunities in the UAE and international markets. Tell me about your brand, goals and timeline and I will get back to you.",
-  footerTagline: "Digital Marketing Specialist · Strategy · Campaigns · Performance"
+  footerTagline: "Digital Marketing & Media Campaign Specialist · Meta Ads · Email · Lead generation"
 };
