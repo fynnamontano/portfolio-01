@@ -205,3 +205,6 @@ section.intro{height:auto}.intro .pin{position:relative;min-height:100svh}
 .intro .icard img{-webkit-mask-image:linear-gradient(to bottom,#000 85%,transparent 99%);mask-image:linear-gradient(to bottom,#000 85%,transparent 99%)}
 @media(max-width:860px){.intro .pin{min-height:auto;padding-bottom:48px}}
 .intro .icard img{-webkit-mask-image:linear-gradient(to bottom,#000 85%,transparent 99%),linear-gradient(to left,transparent 0,#000 14%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 85%,transparent 99%),linear-gradient(to left,transparent 0,#000 14%);mask-composite:intersect}
+
+/* About section without a photo */
+#about .about{grid-template-columns:1fr;max-width:860px}

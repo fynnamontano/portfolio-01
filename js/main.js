@@ -12,7 +12,7 @@ $('#kpis').innerHTML=(S.results||[]).map(r=>`<div class="kp"><b>${esc(r.value)}<
 if(S.toolGroups)$('#tgroups').innerHTML=S.toolGroups.map(g=>`<div class="card rv"><h4>${esc(g[0])}</h4><div class="skills">${g[1].map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>`).join('');
 $('#hpills').innerHTML=S.hero.pills.map(p=>`<span class="chip">${esc(p)}</span>`).join('');
 $('#tools').innerHTML=[...S.tools,...S.tools].map(t=>`<span>${esc(t)}</span>`).join('');
-$('#pic').src=im(S.images.casual);$('#ah').textContent=S.about.heading;
+$('#ah').textContent=S.about.heading;
 $('#ap').className='ap rv';$('#ap').innerHTML=S.about.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('');
 $('#ind').innerHTML=S.industries.map(i=>`<span>${esc(i)}</span>`).join('');
 $('#stats').innerHTML=S.stats.map(s=>`<div class="card rv"><b data-n="${s.count}" data-s="${s.suffix}">0</b><span>${esc(s.label)}</span></div>`).join('');
