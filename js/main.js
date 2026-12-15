@@ -5,8 +5,8 @@ const first=S.name.split(' ')[0];$('#nm').textContent=first;
 if(S.intro){$('#iname').textContent=S.name+'.';$('#ieyebrow').textContent=S.hero.eyebrow;$('#itag').textContent=S.intro.tagline;$('#ichips').innerHTML=S.intro.chips.map(c=>`<span>${esc(c)}</span>`).join('');$('#ibadge').textContent=S.intro.badge;$('#iphoto').src=im(S.images.cutout||S.images.casual);$('#iwa').href=`https://wa.me/${S.whatsapp}?text=${encodeURIComponent(S.whatsappMessage)}`}
 {const sec=$('#intro'),card=$('#icard'),arch=$('#iarch'),ring=$('#iring'),txt=$('.itxt'),badge=$('#ibadge'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;let raf=0,mx=0,my=0;
 const tilt=()=>{raf=0;const r=sec.getBoundingClientRect(),range=Math.max(1,sec.offsetHeight-innerHeight),p=Math.min(1,Math.max(0,-r.top/range));
-const ry=-10+p*20+mx*8,rx=my*-5;card.style.transform=`perspective(1200px) translateY(${p*-40}px) rotateY(${ry}deg) rotateX(${rx}deg) scale(${1+p*.1})`;
-arch.style.transform=`translate(${mx*-14}px,${p*60+my*-10}px) scale(${1-p*.08})`;ring.style.transform=`translate(${mx*-24}px,${p*110}px) rotate(${p*120}deg)`;
+const ry=-10+p*20+mx*8,rx=my*-5;card.style.transform=`perspective(1200px) translateY(${p*-10}px) rotateY(${ry}deg) rotateX(${rx}deg) scale(${1-p*.04})`;
+arch.style.transform=`translate(${mx*-14}px,${p*40+my*-10}px) scale(${1-p*.08})`;ring.style.transform=`translate(${mx*-24}px,${p*110}px) rotate(${p*120}deg)`;
 txt.style.transform=`translateY(${p*-70}px)`;txt.style.opacity=1-p*.9;badge.style.transform=`translate(${p*50+mx*20}px,${p*-110+my*12}px)`};
 if(!still){addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(tilt)},{passive:true});addEventListener('resize',tilt);
 if(matchMedia('(pointer:fine)').matches)sec.addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;if(!raf)raf=requestAnimationFrame(tilt)});tilt()}}
