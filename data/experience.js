@@ -43,7 +43,7 @@ window.EXPERIENCE = [
     ]
   },
   {
-    role: "Social Media & Marketing Manager | Executive Assistant",
+    role: "Social Media & Marketing Manager",
     company: "Romaboots / Quatro Philippines / Various Skincare Brands",
     place: "",
     period: "Apr 2019 – Oct 2022",
@@ -55,7 +55,7 @@ window.EXPERIENCE = [
     ]
   },
   {
-    role: "Facebook Ads Farming & Specialist",
+    role: "Facebook Ads Specialist",
     company: "Custard Apple Outsourcing Inc.",
     place: "Philippines",
     period: "Oct 2016 – Apr 2019",

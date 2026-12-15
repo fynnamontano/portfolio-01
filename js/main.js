@@ -4,12 +4,12 @@ const first=S.name.split(' ')[0];$('#nm').textContent=first;
 /* intro: name + photo first, photo turns in 3D as you scroll */
 if(S.intro){$('#iname').textContent=S.name+'.';$('#ieyebrow').textContent=S.hero.eyebrow;$('#itag').textContent=S.intro.tagline;$('#ichips').innerHTML=S.intro.chips.map(c=>`<span>${esc(c)}</span>`).join('');$('#ibadge').textContent=S.intro.badge;$('#iphoto').src=im(S.images.cutout||S.images.casual);$('#iwa').href=`https://wa.me/${S.whatsapp}?text=${encodeURIComponent(S.whatsappMessage)}`}
 
-$('#eyebrow').textContent=S.hero.eyebrow;$('#h1').textContent=S.hero.headline;$('#lead').textContent=S.hero.lead;
+$('#h1').textContent=S.hero.headline;$('#lead').textContent=S.hero.lead;
 const wa=t=>`https://wa.me/${S.whatsapp}?text=${encodeURIComponent(t)}`;
 $('#wa').href=wa(S.whatsappMessage);$('#cv').href=S.cvFile;
 if(S.hero.promptLead)$('#plead').textContent=S.hero.promptLead;
 $('#kpis').innerHTML=(S.results||[]).map(r=>`<div class="kp"><b>${esc(r.value)}</b><span>${esc(r.label)}</span></div>`).join('');$('#knote').textContent=S.resultsNote||'';
-if(S.toolGroups)$('#tgroups').innerHTML=S.toolGroups.map(g=>`<div class="card rv"><h4>${esc(g[0])}</h4><div class="skills">${g[1].map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>`).join('');
+if(S.toolGroups)$('#tgroups').innerHTML=`<div class="card tlist rv">${S.toolGroups.map(g=>`<div class="trow"><h4>${esc(g[0])}</h4><div class="skills">${g[1].map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>`).join('')}</div>`;
 $('#hpills').innerHTML=S.hero.pills.map(p=>`<span class="chip">${esc(p)}</span>`).join('');
 $('#tools').innerHTML=[...S.tools,...S.tools].map(t=>`<span>${esc(t)}</span>`).join('');
 $('#ah').textContent=S.about.heading;

@@ -208,3 +208,102 @@ section.intro{height:auto}.intro .pin{position:relative;min-height:100svh}
 
 /* About section without a photo */
 #about .about{grid-template-columns:1fr;max-width:860px}
+
+/* ===== Layout polish: spacing and boxes (desktop + phone) ===== */
+section{padding:92px 0}
+section.kpis{padding:44px 0 38px}
+#testimonials{padding-bottom:40px}
+#contact{padding-top:40px}
+.hero{min-height:auto;padding:96px 0 84px}
+.hero .h1{margin-top:0}
+.prompt .t{min-height:2.4em}
+.prompt .chips{justify-content:flex-start;gap:10px}
+.prompt .go{margin-left:auto}
+
+/* About */
+#ind{margin-top:22px}
+.stats{margin-top:40px}
+.vals .card,.stats .card{height:100%}
+.edu{margin-top:16px}
+
+/* Tools: one card, one row per group */
+.tgrid{display:block;margin-top:18px}
+.tlist{padding:10px 30px}
+.trow{display:grid;grid-template-columns:200px 1fr;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid var(--g)}
+.trow:last-child{border-bottom:0}
+.trow h4{margin:0;font-size:1rem}
+.trow .skills{margin:0;gap:8px}
+.trow .skills span,.trow .skills span:nth-child(n){background:var(--g);color:var(--k);font-size:.88rem;padding:7px 14px}
+
+/* Services: equal-height boxes */
+.svc{align-items:stretch}
+.sv{height:100%;display:flex;flex-direction:column}
+.sv .pl{margin-top:auto;padding-top:14px}
+
+/* Brand logos: centred rows, no orphan gap */
+.logos{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.logos .logo{flex:0 0 calc((100% - 5*16px)/6);height:120px;padding:18px}
+
+/* Testimonials: grid instead of a cut-off scroller */
+.tm{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;overflow:visible;padding-bottom:0}
+.tq{flex:none;padding:28px}
+
+/* Contact */
+.cta{padding:72px 24px}
+.cgrid{align-items:start}
+
+@media(max-width:1000px){
+  .logos .logo{flex-basis:calc((100% - 3*14px)/4)}
+  .tm{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  section{padding:60px 0}
+  section.kpis{padding:36px 0 30px}
+  #testimonials{padding-bottom:24px}
+  #contact{padding-top:24px}
+  .wrap{padding:0 18px}
+  .hero{padding:56px 0 56px}
+  .hero .h1{font-size:clamp(2rem,9vw,2.6rem);max-width:none}
+  .hero .sub{font-size:1rem}
+  .prompt{margin-top:26px;padding:16px 16px 14px 18px}
+  .prompt .t{font-size:1.02rem;min-height:3.2em}
+  .prompt .chips .chip{font-size:.8rem;padding:6px 11px}
+  .prompt .go{width:40px;height:40px}
+  h2{font-size:clamp(2rem,8.5vw,2.6rem)}
+  .sub{font-size:1rem}
+  .skills{gap:8px}
+  .skills span{font-size:.85rem;padding:7px 13px}
+  #ind{display:flex;flex-wrap:wrap}
+  .stats{gap:10px;margin-top:28px}.stats .card{padding:18px}
+  .vals{grid-template-columns:1fr;gap:10px}.vals .card{padding:20px}
+  .vals h3{font-size:1.15rem}
+  .edu{padding:22px}.edu h3{font-size:1.2rem}
+  .tlist{padding:4px 18px}
+  .trow{grid-template-columns:1fr;gap:10px;padding:14px 0}
+  .svc{grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+  .sv{padding:18px;border-radius:20px}
+  .sv h3{font-size:1.02rem;margin-bottom:6px}
+  .sv p{font-size:.82rem;line-height:1.45}
+  .sv .pl{font-size:.8rem}
+  .sv.open{grid-column:1/-1}
+  .tl{margin-top:28px}
+  .logos{gap:10px;margin-top:30px}
+  .logos .logo{flex-basis:calc((100% - 2*10px)/3);height:86px;padding:12px;border-radius:16px}
+  .logo img{max-height:46px}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-18px;margin-right:-18px;padding:0 18px 4px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs .chip{flex:0 0 auto;padding:10px 16px;font-size:.9rem}
+  .gal{margin-top:20px}
+  .cases{gap:12px;margin-top:28px}
+  .tm{grid-template-columns:1fr;gap:12px;margin-top:28px}
+  .tq{padding:22px;gap:16px}.tq p{font-size:1.08rem}
+  .cta{padding:48px 20px;border-radius:28px}
+  .cgrid .card{padding:22px}
+  #enq .nav2{flex-direction:column}
+  #enq .nav2 .btn{width:100%;text-align:center}
+}
+@media(max-width:380px){.svc{grid-template-columns:1fr}}
+.prompt .chips{flex-wrap:nowrap;align-items:flex-end}.prompt #hpills{flex:1}
+.prompt .go{flex:0 0 auto}
+@media(max-width:760px){.prompt .go{display:none}.prompt .t{min-height:2.6em}}
+@media(max-width:760px){#enq .nav2 .btn{justify-content:center;display:flex}}
